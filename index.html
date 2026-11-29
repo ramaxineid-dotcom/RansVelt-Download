@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f0e6">
+<meta name="description" content="RansVelt Download — download media dari berbagai platform dengan mudah.">
+<title>RANSVELT DOWNLOAD — Download Apapun Dari Sini</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f0e6;--ink:#171717;--blue:#5b7cff;--lime:#d7ff62;--pink:#ff8ca8;--line:3px solid var(--ink);--shadow:7px 7px 0 var(--ink)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Space Grotesk',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.15;background-image:radial-gradient(#171717 .7px,transparent .7px);background-size:13px 13px;z-index:-1}
+.wrap{max-width:1080px;margin:auto;padding:24px 20px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-1.2px;font-size:20px}.mark{width:41px;height:41px;background:var(--blue);border:var(--line);box-shadow:3px 3px 0 var(--ink);display:grid;place-items:center;transform:rotate(-5deg);font-size:22px}
+.pill{border:2px solid var(--ink);border-radius:999px;padding:8px 13px;font-size:10px;font-weight:800;background:var(--lime);letter-spacing:1px}
+.hero{text-align:center;padding:75px 0 42px;animation:rise .7s both}.eyebrow{font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(47px,10vw,94px);line-height:.94;letter-spacing:-6px;margin:18px 0 16px;font-weight:800}h1 span{display:inline-block;background:var(--blue);padding:0 12px 8px;transform:rotate(-2deg);border:var(--line);box-shadow:6px 6px 0 var(--ink)}
+.sub{max-width:560px;margin:22px auto 0;color:#555;font-size:15px;line-height:1.65}
+.panel{max-width:780px;margin:0 auto;background:white;border:var(--line);box-shadow:var(--shadow);padding:25px;position:relative;animation:rise .8s .1s both}
+.panel:before{content:"PASTE YOUR LINK";position:absolute;top:-14px;left:20px;background:var(--lime);border:2px solid var(--ink);padding:5px 10px;font-size:10px;font-weight:800;letter-spacing:1.5px}
+.inputrow{display:flex;gap:10px;margin-top:7px}.url{flex:1;min-width:0;border:var(--line);padding:17px 16px;font:600 14px 'Space Grotesk';outline:none;background:#fafafa;transition:.2s}.url:focus{box-shadow:4px 4px 0 var(--blue);transform:translate(-2px,-2px)}
+.btn{border:var(--line);background:var(--blue);box-shadow:4px 4px 0 var(--ink);padding:0 24px;font:800 14px 'Space Grotesk';cursor:pointer;transition:.18s;white-space:nowrap}.btn:hover{transform:translate(-3px,-3px);box-shadow:7px 7px 0 var(--ink)}.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}.btn:disabled{opacity:.6;cursor:wait}
+.hint{display:flex;justify-content:space-between;gap:10px;margin-top:13px;color:#777;font-size:11px;font-weight:600;flex-wrap:wrap}
+.platforms{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:24px auto 0;max-width:780px}.platform{border:2px solid var(--ink);background:#fff;padding:7px 11px;font-size:10px;font-weight:800;box-shadow:2px 2px 0 var(--ink);transition:.18s}.platform:hover{transform:translateY(-3px) rotate(-2deg);background:var(--lime)}
+.status{display:none;margin:24px auto 0;max-width:780px;border:var(--line);padding:15px;background:var(--lime);font-weight:700;box-shadow:4px 4px 0 var(--ink);animation:pop .3s both;line-height:1.5}
+.loader{display:inline-block;width:15px;height:15px;border:3px solid #222;border-right-color:transparent;border-radius:50%;vertical-align:middle;margin-right:8px;animation:spin .7s linear infinite}
+.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:25px auto 0;max-width:930px}
+.result-head{max-width:930px;margin:30px auto 0;display:none;align-items:end;justify-content:space-between;gap:12px}.result-head h2{font-size:22px;letter-spacing:-1px;margin:0}.result-head small{font-size:11px;color:#777;font-weight:700}
+.item{background:#fff;border:var(--line);box-shadow:5px 5px 0 var(--ink);padding:12px;animation:pop .35s both;transition:.2s;min-width:0}.item:hover{transform:translateY(-5px) rotate(-.4deg)}
+.thumb{width:100%;aspect-ratio:4/3;object-fit:cover;border:2px solid var(--ink);background:#eee}.video-preview{width:100%;aspect-ratio:4/3;object-fit:contain;background:#111;border:2px solid var(--ink)}
+.itemfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}.type{font-size:11px;font-weight:800;text-transform:uppercase;overflow-wrap:anywhere}.dl{display:inline-block;background:var(--lime);color:var(--ink);border:2px solid var(--ink);padding:9px 12px;text-decoration:none;font-size:11px;font-weight:800;box-shadow:2px 2px 0 var(--ink);transition:.15s;white-space:nowrap}.dl:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+.meta{font-size:12px;font-weight:700;margin:10px 0 0;line-height:1.4}.author{font-size:10px;color:#777;margin-top:4px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;max-width:930px;margin:58px auto 0}.feature{border:var(--line);padding:17px;background:var(--pink);box-shadow:4px 4px 0 var(--ink);transform:rotate(var(--r))}.feature:nth-child(2){background:var(--lime)}.feature:nth-child(3){background:#b7c5ff}.feature b{font-size:14px}.feature p{font-size:11px;line-height:1.5;margin:8px 0 0}
+footer{text-align:center;margin-top:55px;font-size:11px;font-weight:700;color:#777;letter-spacing:1px}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:600px){.wrap{padding:18px 15px 40px}.hero{padding:62px 0 35px}h1{letter-spacing:-3px}.panel{padding:20px 14px}.inputrow{flex-direction:column}.btn{padding:16px}.hint{font-size:10px}.features{grid-template-columns:1fr;margin-top:42px}.feature{transform:none}.pill{font-size:9px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="top"><div class="brand"><img class="brand-logo" src="https://cdn.imagetourls.com/uploads/tyImg/1eseis6Q8.jpg" alt="RansVelt logo"> <span>RANSVELT</span></div><div class="pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg> ALL IN ONE DOWNLOADER</div></header>
+<section class="hero"><div class="eyebrow">ONE LINK. MANY POSSIBILITIES.</div><h1>RANSVELT <span>DOWNLOAD.</span></h1><p class="sub">Download Apapun Dari Sini. Tempel tautan dari platform yang didukung, lalu ambil media favoritmu dengan mudah.</p></section>
+<section class="panel">
+ <div class="inputrow"><input id="mediaUrl" class="url" type="url" placeholder="Tempel link TikTok, Instagram, Facebook, X, dll..." autocomplete="off" aria-label="URL media"><button id="go" class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg> DOWNLOAD</button></div>
+ <div class="hint"><span>↳ PASTE LINK MEDIA DI ATAS</span><span>PUBLIC CONTENT ONLY</span></div>
+</section>
+<div class="platforms" aria-label="Platform yang didukung"><span class="platform">TIKTOK</span><span class="platform">INSTAGRAM</span><span class="platform">FACEBOOK</span><span class="platform">X / TWITTER</span><span class="platform">PINTEREST</span><span class="platform">SPOTIFY</span><span class="platform">MEDIAFIRE</span><span class="platform">GOOGLE DRIVE</span><span class="platform">GITHUB</span></div>
+<div id="status" class="status" role="status" aria-live="polite"></div>
+<div class="result-head" id="resultHead"><h2 id="resultTitle">Hasil Download</h2><small id="resultMeta"></small></div>
+<section id="results" class="results"></section>
+<section class="features"><article class="feature" style="--r:-2deg"><b>01 / PASTE</b><p>Salin tautan media dari platform yang didukung.</p></article><article class="feature" style="--r:1deg"><b>02 / PROCESS</b><p>Sistem mengenali platform dan mencari media.</p></article><article class="feature" style="--r:-1deg"><b>03 / DOWNLOAD</b><p>Pilih kualitas atau file yang ingin disimpan.</p></article></section>
+<footer>RANSVELT DOWNLOAD</footer>
+</main>
+<script src="config.js"></script>
+<script>
+const $=s=>document.querySelector(s),input=$('#mediaUrl'),btn=$('#go'),statusBox=$('#status'),results=$('#results'),head=$('#resultHead');
+function showStatus(message,loading=false){statusBox.style.display='block';statusBox.replaceChildren();if(loading){const spinner=document.createElement('span');spinner.className='loader';statusBox.append(spinner)}statusBox.append(document.createTextNode(message))}
+function safeHttpUrl(value){if(typeof value!=='string')return '';try{const u=new URL(value);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}}
+function collectMedia(payload){
+ const root=payload?.result??payload?.data??payload;
+ const out=[],seen=new Set();
+ const add=(url,type='file',quality='',thumb='')=>{url=safeHttpUrl(url);if(!url||seen.has(url))return;seen.add(url);out.push({url,type:String(type||'file'),quality:String(quality||''),thumb:safeHttpUrl(thumb)})};
+ if(Array.isArray(root?.media))root.media.forEach(x=>add(x?.url??x?.download_url??x?.src,x?.type,x?.quality,x?.thumbnail??root?.thumbnail));
+ if(Array.isArray(root?.images))root.images.forEach((x,i)=>add(typeof x==='string'?x:(x?.url??x?.src),'image',x?.quality||`IMAGE ${i+1}`,root?.thumbnail));
+ if(Array.isArray(root?.videos))root.videos.forEach((x,i)=>add(typeof x==='string'?x:(x?.url??x?.src),'video',x?.quality||`VIDEO ${i+1}`,root?.thumbnail));
+ if(Array.isArray(root?.audios))root.audios.forEach((x,i)=>add(typeof x==='string'?x:(x?.url??x?.src),'audio',x?.quality||`AUDIO ${i+1}`));
+ ['video_no_watermark','video','video_hd','video_sd','video_watermark','audio','download_url','url'].forEach(k=>{if(typeof root?.[k]==='string')add(root[k],k.includes('audio')?'audio':k.includes('video')?'video':'file',k.replaceAll('_',' '),root?.thumbnail??root?.thumb)});
+ if(!out.length&&Array.isArray(root?.downloads))root.downloads.forEach(x=>add(x?.url,x?.type,x?.quality,x?.thumbnail));
+ return {items:out,meta:root||{}};
+}
+function renderMedia(items,meta){
+ results.replaceChildren();head.style.display='flex';
+ $('#resultTitle').textContent=meta.title||'Hasil Download';
+ $('#resultMeta').textContent=[meta.platform,meta.author_name||meta.author].filter(Boolean).join(' · ').toUpperCase()||`${items.length} FILE`;
+ items.forEach((item,index)=>{
+  const card=document.createElement('article');card.className='item';
+  let preview;
+  if(item.type.toLowerCase().includes('video')){preview=document.createElement('video');preview.className='video-preview';preview.controls=true;preview.preload='metadata';preview.playsInline=true;preview.src=item.url;if(item.thumb)preview.poster=item.thumb}
+  else if(item.type.toLowerCase().includes('audio')){preview=document.createElement('div');preview.className='thumb';preview.style.display='grid';preview.style.placeItems='center';preview.style.fontSize='42px';preview.innerHTML='<svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M28 8v25a7 7 0 1 1-4-6V14l17-4v18a7 7 0 1 1-4-6V6z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';}
+  else{preview=document.createElement('img');preview.className='thumb';preview.alt='Preview media';preview.src=item.thumb||item.url;preview.loading='lazy';preview.onerror=()=>{if(item.thumb&&preview.src!==item.thumb)preview.src=item.thumb;else preview.style.display='none'}}
+  const foot=document.createElement('div');foot.className='itemfoot';
+  const label=document.createElement('span');label.className='type';label.textContent=(item.quality||item.type||`FILE ${index+1}`).toUpperCase();
+  const link=document.createElement('a');link.className='dl';link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';link.download='';link.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg> DOWNLOAD';
+  foot.append(label,link);card.append(preview);
+  if(index===0&&meta.title){const title=document.createElement('div');title.className='meta';title.textContent=meta.title;card.append(title)}
+  if(index===0&&(meta.author_name||meta.author)){const author=document.createElement('div');author.className='author';author.textContent='@'+(meta.author_name||meta.author);card.append(author)}
+  card.append(foot);results.append(card);
+ });
+}
+async function run(){
+ const url=input.value.trim();results.replaceChildren();head.style.display='none';
+ if(!url){showStatus('Tempel tautan media terlebih dahulu.');input.focus();return}
+ const cfg=window.RANSVELT_CONFIG||{};
+ if(!cfg.API_KEY){showStatus('API Key belum diatur. Periksa file config.js.');return}
+ let parsed;try{parsed=new URL(url);if(!['http:','https:'].includes(parsed.protocol))throw new Error()}catch{showStatus('Format tautan tidak valid. Pastikan dimulai dengan https://');return}
+ btn.disabled=true;btn.textContent='SCANNING...';document.querySelector('.panel').classList.add('scanning');showStatus('Memindai tautan dan mencari media yang tersedia...',true);
+ try{
+  const endpoint=new URL(cfg.API_URL||'https://www.yanzapi.my.id/api/downloader/aio');
+  endpoint.searchParams.set('url',url);endpoint.searchParams.set('apikey',cfg.API_KEY);
+  const response=await fetch(endpoint.toString(),{method:'GET',headers:{'Accept':'application/json'}});
+  const data=await response.json().catch(()=>null);
+  if(!response.ok)throw new Error(data?.error||data?.message||`Server merespons HTTP ${response.status}`);
+  if(!data)throw new Error('Respons API bukan JSON yang valid.');
+  if(data.status===false)throw new Error(data.error||data.message||data.code||'API gagal memproses tautan.');
+  const {items,meta}=collectMedia(data);
+  if(!items.length)throw new Error('Link media tidak ditemukan pada respons API. Pastikan tautan publik dan didukung.');
+  renderMedia(items,meta);showStatus(`Berhasil! ${items.length} pilihan media ditemukan. Klik DOWNLOAD untuk membuka atau menyimpan file.`);
+ }catch(err){showStatus('Gagal mengunduh: '+(err.message||'Terjadi kesalahan')+'. Cek link, API Key, kuota harian, lalu coba lagi.')}
+ finally{document.querySelector('.panel').classList.remove('scanning');btn.disabled=false;btn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg> DOWNLOAD'}
+}
+btn.addEventListener('click',run);input.addEventListener('keydown',e=>{if(e.key==='Enter')run()});
+</script>
+
+<!-- IKLAN FOLLOW SALURAN WHATSAPP -->
+<div class="ad-overlay" id="channelAd" role="dialog" aria-modal="true" aria-labelledby="adTitle">
+ <div class="ad-card">
+  <div class="ad-tag">ANNOUNCEMENT / RANSVELT</div>
+  <button class="ad-close" id="skipAdTop" aria-label="Tutup iklan">×</button>
+  <img class="wa-logo" src="https://cdn.imagetourls.com/uploads/tyImg/pQpqILuO.jpg" alt="WhatsApp" referrerpolicy="no-referrer">
+  <div class="ad-kicker">JANGAN SAMPAI KETINGGALAN</div>
+  <h2 id="adTitle">FOLLOW SALURAN<br><span>WHATSAPP ADMIN</span></h2>
+  <p>Dapatkan info, update, dan pengumuman terbaru langsung dari saluran WhatsApp admin.</p>
+  <a class="ad-follow" href="https://whatsapp.com/channel/0029VbEMYsj7Noa1rE5aqn2A" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4 10 14M19 13v6H5V5h6"/></svg> OPEN WHATSAPP</a>
+  <button class="ad-skip" id="skipAd">Lewati <span>→</span></button>
+  <div class="ad-foot">THANK YOU FOR YOUR SUPPORT</div>
+ </div>
+</div>
+<style>
+.ad-overlay{position:fixed;inset:0;z-index:9999;background:rgba(20,20,20,.68);backdrop-filter:blur(5px);display:grid;place-items:center;padding:18px;animation:adFade .35s ease both}
+.ad-card{position:relative;width:min(100%,440px);background:#fff;border:3px solid #171717;box-shadow:10px 10px 0 #171717;padding:34px 25px 22px;text-align:center;animation:adPop .45s cubic-bezier(.2,.8,.2,1) both;overflow:hidden}
+.ad-card:before{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:#d7ff62;right:-75px;top:-85px;z-index:0}
+.ad-tag{position:relative;z-index:1;display:inline-block;background:#d7ff62;border:2px solid #171717;padding:6px 10px;font-size:9px;font-weight:800;letter-spacing:1.5px}
+.ad-close{position:absolute;right:12px;top:12px;z-index:2;width:32px;height:32px;background:#fff;border:2px solid #171717;font-size:23px;line-height:1;cursor:pointer;box-shadow:2px 2px 0 #171717}
+.wa-logo{position:relative;z-index:1;width:72px;height:72px;margin:22px auto 14px;border:3px solid #171717;background:#baff72;box-shadow:4px 4px 0 #171717;display:block;object-fit:cover;transform:rotate(-5deg)}
+.ad-kicker{font-size:10px;font-weight:800;letter-spacing:2px;color:#555}
+.ad-card h2{font-size:clamp(27px,7vw,38px);line-height:.98;letter-spacing:-1.7px;margin:12px 0 13px;font-weight:800}
+.ad-card h2 span{display:inline-block;background:#5b7cff;padding:5px 8px;border:2px solid #171717;box-shadow:3px 3px 0 #171717;transform:rotate(-1.5deg);margin-top:5px}
+.ad-card p{font-size:13px;line-height:1.55;color:#555;max-width:320px;margin:20px auto}
+.ad-follow{display:flex;align-items:center;justify-content:center;gap:18px;text-decoration:none;color:#171717;background:#d7ff62;border:3px solid #171717;box-shadow:5px 5px 0 #171717;padding:15px 18px;font-size:13px;font-weight:800;letter-spacing:.5px;transition:.18s}
+.ad-follow:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 #171717}.ad-follow span{font-size:20px}
+.ad-skip{margin:17px auto 0;display:block;border:0;background:transparent;font:700 12px 'Space Grotesk',sans-serif;color:#666;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:8px 12px}
+.ad-skip:hover{color:#171717}.ad-foot{font-size:9px;font-weight:800;letter-spacing:1.5px;color:#999;margin-top:15px}
+.ad-overlay.hidden{display:none}
+@keyframes adFade{from{opacity:0}to{opacity:1}}@keyframes adPop{from{opacity:0;transform:translateY(22px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:420px){.ad-card{padding:30px 18px 18px}.ad-card p{font-size:12px}}
+</style>
+<script>
+(()=>{const overlay=document.getElementById('channelAd');const close=()=>{overlay.classList.add('hidden');document.body.style.overflow=''};document.body.style.overflow='hidden';document.getElementById('skipAd').addEventListener('click',close);document.getElementById('skipAdTop').addEventListener('click',close)})();
+</script>
+
+<style>
+:root{--paper:#eef3fb;--ink:#101a35;--blue:#1769e8;--lime:#e9f1ff;--pink:#f3f7ff;--line:1px solid rgba(255,255,255,.78);--shadow:0 18px 55px rgba(19,48,100,.13)}
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at 12% 4%,rgba(255,255,255,.98),transparent 36%),radial-gradient(ellipse at 88% 18%,rgba(40,111,232,.13),transparent 34%),linear-gradient(145deg,#f7f9fd,#e8effa 55%,#f4f7fc);color:#14213d}
+body:before{opacity:.18;background-image:radial-gradient(rgba(29,74,139,.24) .65px,transparent .65px);background-size:17px 17px}
+.wrap{max-width:1120px}
+.top{padding:12px 16px;border:1px solid rgba(255,255,255,.9);border-radius:22px;background:rgba(255,255,255,.55);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 8px 30px rgba(32,65,120,.08)}
+.brand{gap:12px;color:#14213d;letter-spacing:-.8px}
+.brand-logo{width:46px;height:46px;object-fit:cover;border-radius:14px;border:1px solid rgba(255,255,255,.9);box-shadow:0 5px 16px rgba(15,45,100,.18)}
+.pill{display:flex;align-items:center;gap:7px;border:1px solid rgba(255,255,255,.95);border-radius:999px;background:rgba(255,255,255,.65);color:#174d9e;box-shadow:inset 0 1px 0 white,0 5px 15px rgba(30,75,145,.07);letter-spacing:.7px}
+.pill svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.hero{padding-top:82px}
+.eyebrow{color:#d92d43;letter-spacing:3.5px}
+h1{color:#14213d;letter-spacing:-5px}
+h1 span{background:linear-gradient(120deg,#e32942,#f04455);color:white;border:1px solid rgba(255,255,255,.8);border-radius:17px;box-shadow:0 12px 30px rgba(218,39,62,.2);padding:3px 14px 10px}
+.sub{color:#60708c}
+.panel{border:1px solid rgba(255,255,255,.95);border-radius:26px;background:rgba(255,255,255,.64);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);box-shadow:0 20px 60px rgba(24,56,112,.12),inset 0 1px 0 white;padding:30px}
+.panel:before{background:rgba(255,255,255,.88);color:#d92d43;border:1px solid rgba(255,255,255,.95);border-radius:999px;box-shadow:0 5px 18px rgba(24,56,112,.08)}
+.url{border:1px solid rgba(42,76,130,.13);border-radius:15px;background:rgba(255,255,255,.82);color:#14213d;box-shadow:inset 0 2px 8px rgba(30,60,110,.04)}
+.url:focus{box-shadow:0 0 0 4px rgba(23,105,232,.12);transform:none}
+.btn{border:1px solid rgba(255,255,255,.6);border-radius:15px;background:linear-gradient(135deg,#e72f48,#c91635);color:white;box-shadow:0 9px 20px rgba(204,27,54,.22);display:flex;align-items:center;justify-content:center;gap:9px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 26px rgba(204,27,54,.28)}
+.btn:active{transform:scale(.98);box-shadow:0 4px 10px rgba(204,27,54,.2)}
+.btn svg,.dl svg,.ad-follow svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hint{color:#71809b}
+.platforms{gap:9px}
+.platform{border:1px solid rgba(255,255,255,.9);border-radius:999px;background:rgba(255,255,255,.62);color:#3a5278;box-shadow:0 5px 14px rgba(30,65,120,.07);padding:8px 13px}
+.platform:hover{background:#e9f1ff;transform:translateY(-2px);color:#d92d43}
+.status{border:1px solid rgba(255,255,255,.95);border-radius:17px;background:rgba(255,255,255,.78);color:#18365f;box-shadow:0 10px 30px rgba(24,56,112,.1);backdrop-filter:blur(18px)}
+.loader{border-color:#d92d43;border-right-color:transparent}
+.result-head h2{color:#14213d}
+.item{border:1px solid rgba(255,255,255,.95);border-radius:20px;background:rgba(255,255,255,.7);backdrop-filter:blur(18px);box-shadow:0 12px 35px rgba(24,56,112,.1);padding:13px}
+.item:hover{transform:translateY(-4px)}
+.thumb,.video-preview{border:1px solid rgba(40,76,130,.13);border-radius:13px}
+.dl{border:1px solid rgba(255,255,255,.65);border-radius:12px;background:linear-gradient(135deg,#e72f48,#c91635);color:white;box-shadow:0 6px 14px rgba(204,27,54,.18);display:inline-flex;align-items:center;gap:7px}
+.dl:hover{transform:translateY(-2px);box-shadow:0 9px 18px rgba(204,27,54,.25)}
+.feature{border:1px solid rgba(255,255,255,.9);border-radius:19px;background:rgba(255,255,255,.58)!important;backdrop-filter:blur(15px);box-shadow:0 10px 28px rgba(24,56,112,.08);transform:none!important}
+.feature:nth-child(2){background:rgba(220,233,255,.62)!important}
+.feature:nth-child(3){background:rgba(255,225,229,.72)!important}
+.feature b{color:#d92d43}
+.feature p{color:#60708c}
+footer{color:#8290a7}
+.ad-overlay{background:rgba(13,27,53,.56);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.ad-card{border:1px solid rgba(255,255,255,.9);border-radius:28px;background:rgba(255,255,255,.88);backdrop-filter:blur(28px);-webkit-backdrop-filter:blur(28px);box-shadow:0 25px 80px rgba(0,20,60,.3);color:#14213d}
+.ad-card:before{background:rgba(23,105,232,.12)}
+.ad-tag{background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.95);border-radius:999px;color:#d92d43}
+.ad-close{border:1px solid rgba(30,60,110,.15);border-radius:10px;background:rgba(255,255,255,.8);color:#14213d;box-shadow:0 4px 12px rgba(30,60,110,.1)}
+.wa-logo{border:1px solid rgba(255,255,255,.95);border-radius:22px;box-shadow:0 10px 25px rgba(20,50,100,.16);transform:none}
+.ad-kicker{color:#d92d43}
+.ad-card h2{color:#14213d}
+.ad-card h2 span{background:linear-gradient(120deg,#e72f48,#c91635);color:#fff;border:1px solid rgba(255,255,255,.8);border-radius:11px;box-shadow:0 8px 20px rgba(204,27,54,.2);transform:none}
+.ad-card p{color:#65738b}
+.ad-follow{border:1px solid rgba(255,255,255,.8);border-radius:14px;background:linear-gradient(135deg,#1769e8,#114fae);color:white;box-shadow:0 10px 22px rgba(23,105,232,.24)}
+.ad-follow:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(23,105,232,.3)}
+.ad-skip{color:#687792}
+.ad-foot{color:#9aa6b8}
+.panel.scanning{box-shadow:0 20px 65px rgba(23,105,232,.2),0 0 0 3px rgba(23,105,232,.08),inset 0 1px 0 white}
+.panel.scanning:after{content:"";position:absolute;left:0;right:0;top:0;height:3px;pointer-events:none;background:linear-gradient(90deg,transparent,#e72f48,#1769e8,transparent);box-shadow:0 0 18px rgba(23,105,232,.55);animation:scanSweep 1.25s ease-in-out infinite}
+.panel.scanning .url{border-color:rgba(23,105,232,.38)}
+.panel.scanning .btn{background:linear-gradient(120deg,#1769e8,#e72f48);background-size:200% 100%;animation:scanColor 1.5s linear infinite}
+@keyframes scanSweep{0%{transform:translateY(0);opacity:.3}50%{opacity:1}100%{transform:translateY(110px);opacity:.3}}
+@keyframes scanColor{0%{background-position:0 0}100%{background-position:200% 0}}
+@media(max-width:600px){.top{padding:10px 12px;border-radius:17px}.brand-logo{width:39px;height:39px}.panel{padding:23px 15px;border-radius:21px}.hero{padding-top:66px}h1{letter-spacing:-3px}}
+@media(prefers-reduced-motion:reduce){.panel.scanning:after,.panel.scanning .btn{animation:none}}
+</style>
+
+</body></html>
